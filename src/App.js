@@ -3201,6 +3201,10 @@ function Footer() {
           <Logo footer />
           <p className="mt-6 max-w-sm text-sm leading-relaxed text-white/70" data-testid="footer-description">In-home ABA therapy helping children build communication, independence, social skills, and confidence.</p>
           <p className="mt-5 font-semibold text-gold" data-testid="footer-slogan">Teaching Skills. Building Confidence. Changing Futures.</p>
+          <div className="mt-5 flex gap-4" data-testid="footer-social-links">
+            <a href="https://www.facebook.com/ausometeacher" target="_blank" rel="noreferrer" className="text-sm font-semibold text-white/70 hover:text-white" data-testid="footer-social-facebook-link">Facebook</a>
+            <a href="https://www.youtube.com/@au-someteacher9018" target="_blank" rel="noreferrer" className="text-sm font-semibold text-white/70 hover:text-white" data-testid="footer-social-youtube-link">YouTube</a>
+          </div>
         </div>
         <div>
           <h3 className="font-display text-lg font-semibold" data-testid="footer-services-heading">Services</h3>
