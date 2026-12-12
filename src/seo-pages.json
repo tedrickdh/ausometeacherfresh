@@ -3,7 +3,29 @@
     "title": "In-Home ABA Therapy in Spring, TX | Au-Some Teacher",
     "description": "BCBA-led in-home ABA therapy, parent training, and assessments for families in Spring, Klein, The Woodlands, Conroe, Humble, and nearby North Houston communities.",
     "heading": "In-home ABA therapy for families in Spring and North Houston",
-    "intro": "Au-Some Teacher ABA Services helps children build communication, independence, social skills, and confidence through individualized care at home."
+    "intro": "Au-Some Teacher ABA Services helps children build communication, independence, social skills, and confidence through individualized care at home.",
+    "faqs": [
+      [
+        "What is ABA therapy?",
+        "Applied Behavior Analysis is an evidence-based therapy that helps children build meaningful skills while reducing behaviors that interfere with learning, safety, or independence."
+      ],
+      [
+        "Do you accept Medicaid?",
+        "Yes. We currently list Texas Children's Health Plan among accepted plans and can help families verify benefits before beginning services."
+      ],
+      [
+        "Are you accepting new clients?",
+        "Yes. Au-Some Teacher ABA Services is currently accepting new clients throughout the Greater Houston area."
+      ],
+      [
+        "Where do services take place?",
+        "Services are provided in the home and may include collaboration with caregivers, schools, and other providers when appropriate."
+      ],
+      [
+        "What ages do you serve?",
+        "We support children and teens with autism from ages 2 through 18."
+      ]
+    ]
   },
   "/services": {
     "title": "ABA Therapy Services in Spring, TX | Au-Some Teacher",
@@ -12,28 +34,88 @@
     "intro": "Explore individualized therapy, caregiver coaching, assessments, and school collaboration for children and families in the Greater Houston area."
   },
   "/services/aba-therapy": {
-    "title": "In-Home ABA Therapy in Spring, TX | Au-Some Teacher",
+    "title": "In-Home ABA Therapy for Ages 2–18 | Au-Some Teacher",
     "description": "Individualized, BCBA-led in-home ABA therapy for children in Spring and North Houston. Build communication, daily living, social, and safety skills.",
     "heading": "In-home ABA therapy built around your child and family",
-    "intro": "Our BCBA-led programs help children build practical skills where daily life happens, with family collaboration and ongoing progress monitoring."
+    "intro": "Our BCBA-led programs help children build practical skills where daily life happens, with family collaboration and ongoing progress monitoring.",
+    "faqs": [
+      [
+        "Where does ABA therapy take place?",
+        "Our primary service model is in-home ABA therapy, with caregiver participation and collaboration with other settings when appropriate."
+      ],
+      [
+        "How are treatment goals chosen?",
+        "Goals are based on assessment results, caregiver priorities, safety needs, daily routines, and skills that can improve independence and quality of life."
+      ],
+      [
+        "Who oversees treatment?",
+        "A Board Certified Behavior Analyst leads the treatment plan, monitors progress, and provides ongoing clinical supervision."
+      ]
+    ],
+    "serviceName": "In-Home ABA Therapy"
   },
   "/services/parent-training": {
     "title": "ABA Parent Training in Spring, TX | Au-Some Teacher",
     "description": "Practical ABA parent and caregiver training for daily routines, communication, transitions, and skill building at home in the Spring, Texas area.",
     "heading": "Parent and caregiver training for everyday life",
-    "intro": "Work with a BCBA to practice strategies for meals, bedtime, play, transitions, schoolwork, and community routines."
+    "intro": "Work with a BCBA to practice strategies for meals, bedtime, play, transitions, schoolwork, and community routines.",
+    "faqs": [
+      [
+        "Do parents need ABA experience?",
+        "No. Strategies are explained in clear, practical language and practiced within routines your family already knows."
+      ],
+      [
+        "Is caregiver training part of treatment?",
+        "Caregiver participation is an important part of helping skills carry over beyond direct therapy sessions."
+      ],
+      [
+        "Can training focus on a specific routine?",
+        "Yes. Coaching can focus on priorities such as transitions, communication, homework, meals, bedtime, safety, or community outings."
+      ]
+    ],
+    "serviceName": "ABA Parent Training"
   },
   "/services/assessments": {
     "title": "ABA Assessments in Spring, TX | Au-Some Teacher",
     "description": "Learn how Au-Some Teacher's ABA assessments use caregiver input, observation, and skill information to guide individualized treatment planning.",
     "heading": "ABA assessments that guide individualized care",
-    "intro": "A BCBA brings together family priorities, direct observation, and records to develop meaningful treatment goals. This is a treatment assessment, not an autism diagnosis."
+    "intro": "A BCBA brings together family priorities, direct observation, and records to develop meaningful treatment goals. This is a treatment assessment, not an autism diagnosis.",
+    "faqs": [
+      [
+        "Is this a diagnostic autism evaluation?",
+        "Our ABA assessment supports treatment planning. Families seeking an autism diagnosis should work with a qualified diagnostic provider."
+      ],
+      [
+        "What should families provide?",
+        "Helpful items may include diagnostic reports, insurance information, school records, prior evaluations, therapy reports, and a list of current concerns."
+      ],
+      [
+        "What happens after the assessment?",
+        "The BCBA reviews recommendations, develops goals, and completes the documentation needed for treatment planning and applicable authorization steps."
+      ]
+    ],
+    "serviceName": "ABA Assessments"
   },
   "/services/school-collaboration": {
     "title": "ABA School Collaboration | Au-Some Teacher Spring, TX",
     "description": "With family permission, Au-Some Teacher collaborates with educators and providers to help children use skills across home, school, and daily life.",
     "heading": "School collaboration centered on the child",
-    "intro": "With family permission and when appropriate, our team shares relevant strategies and listens to educators to support consistent skill use."
+    "intro": "With family permission and when appropriate, our team shares relevant strategies and listens to educators to support consistent skill use.",
+    "faqs": [
+      [
+        "Will you attend school meetings?",
+        "Participation depends on clinical relevance, family permission, provider availability, and school procedures."
+      ],
+      [
+        "Do you write or control the IEP?",
+        "No. The school team develops and implements the IEP. Our role is to provide relevant clinical input and collaborate within appropriate boundaries."
+      ],
+      [
+        "Why does collaboration matter?",
+        "Children often learn more successfully when the adults supporting them use compatible expectations, communication, and teaching strategies."
+      ]
+    ],
+    "serviceName": "ABA School Collaboration"
   },
   "/insurance": {
     "title": "ABA Insurance Verification in Spring, TX | Au-Some Teacher",
