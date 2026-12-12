@@ -41,6 +41,53 @@ for (const [route, page] of Object.entries(pages)) {
   const fallback = `<main style="max-width:60rem;margin:3rem auto;padding:1rem;font:18px/1.6 Arial,sans-serif"><h1>${escapeHTML(page.heading)}</h1><p>${escapeHTML(page.intro)}</p><nav aria-label="Explore Au-Some Teacher">${links}</nav></main>`;
   html = tag(html, /<div id="root"><\/div>/, `<div id="root">${fallback}</div>`, "React root");
 
+  // Per-route structured data. FAQ and Service data mirror content that is
+  // visibly rendered by the React app for the same route (src/seo-pages.json
+  // "faqs" are copied verbatim from src/App.js).
+  const schemas = [];
+  if (route !== "/") {
+    const segments = route.split("/").filter(Boolean);
+    const items = [{ "@type": "ListItem", position: 1, name: "Home", item: `${site}/` }];
+    segments.forEach((segment, index) => {
+      const itemPath = `/${segments.slice(0, index + 1).join("/")}`;
+      const itemPage = pages[itemPath];
+      items.push({
+        "@type": "ListItem",
+        position: index + 2,
+        name: itemPage ? itemPage.heading : segment.replace(/-/g, " "),
+        item: `${site}${itemPath}`,
+      });
+    });
+    schemas.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items });
+  }
+  if (Array.isArray(page.faqs) && page.faqs.length) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: page.faqs.map(([question, answer]) => ({
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
+    });
+  }
+  if (page.serviceName) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: page.serviceName,
+      serviceType: page.serviceName,
+      url: canonical,
+      description,
+      provider: { "@type": "MedicalBusiness", name: "Au-Some Teacher ABA Services", url: `${site}/` },
+      areaServed: ["Spring, Texas", "Klein, Texas", "The Woodlands, Texas", "Conroe, Texas", "Humble, Texas", "Tomball, Texas", "Magnolia, Texas"],
+    });
+  }
+  if (schemas.length) {
+    const schemaTags = schemas.map((schema) => `    <script type="application/ld+json">\n      ${JSON.stringify(schema)}\n    </script>`).join("\n");
+    html = tag(html, /<\/head>/, `${schemaTags}\n  </head>`, "schema injection point");
+  }
+
   const output = route === "/" ? path.join(build, "index.html") : path.join(build, "_seo", `${route.slice(1)}.html`);
   fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, html);
