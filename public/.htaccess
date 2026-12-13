@@ -23,3 +23,14 @@
   # Unknown URLs must be real 404s instead of duplicate home pages.
   RewriteRule ^ - [R=404,L]
 </IfModule>
+
+# Security headers (added 2026-12-13). mod_headers on Hostinger/Apache.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  # Preserve the CDN's existing upgrade-insecure-requests directive and add frame-ancestors.
+  Header always set Content-Security-Policy "upgrade-insecure-requests; frame-ancestors 'self'"
+</IfModule>
