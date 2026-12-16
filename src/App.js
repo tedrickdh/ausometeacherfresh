@@ -3297,6 +3297,132 @@ function PricingPage() {
   );
 }
 
+function NeurodiversityGuidePage() {
+  const sections = [
+    {
+      heading: "What \u201Cneurodiversity-affirming\u201D means",
+      paragraphs: [
+        "Neurodiversity is the idea that brains naturally vary, and that autism is one of those variations — not a defect to be erased. A neurodiversity-affirming approach starts from respect: your child is a whole person with strengths, preferences, and a way of experiencing the world that deserves to be understood, not punished out of them.",
+        "That does not mean we do nothing. Families come to us because they want support — with communication, daily routines, safety, school readiness, and independence. Affirming ABA works on the skills that improve your child\u2019s quality of life, chosen with you, while honoring who your child already is.",
+      ],
+    },
+    {
+      heading: "Communication first, in whatever form works",
+      paragraphs: [
+        "The first priority in our practice is communication. A child who can tell us \u201CI need a break,\u201D \u201CI want that,\u201D \u201Cthat hurts,\u201D or \u201Cno\u201D is a child with more safety, more independence, and less frustration.",
+        "Communication does not have to mean spoken words. It can be sign language, picture exchange, or an AAC device or app. If your child points, gestures, or uses a device to be heard, that counts — and we build on it. We never withhold a communication tool to force speech, and we never require eye contact as proof of listening. Listening looks different for different children, and that is okay.",
+        "Imagine a young boy who flaps his hands when he is excited and covers his ears at loud sounds. In an affirming program, nobody\u2019s goal is to stop the flapping or make him sit still for a photo. The goal might be teaching him to hand over a \u201Cbreak\u201D card when the room gets too loud — so he can advocate for himself instead of melting down. His joy stays his. His needs get met.",
+      ],
+    },
+    {
+      heading: "Harmless stimming is left alone",
+      paragraphs: [
+        "Stimming — rocking, hand-flapping, humming, spinning, lining up toys — is how many autistic children regulate their bodies, express joy, or cope with a world that can feel like too much. In our practice, harmless stimming is left alone when it is safe.",
+        "We only step in when a behavior is dangerous to your child or someone else, or when it truly blocks learning and daily life — and even then, the question we ask first is why. Behavior is communication. A child who is hitting may be overwhelmed, in pain, or unable to say what they need. Teaching a safer way to communicate that need works better, and lasts longer, than simply trying to stop the behavior.",
+      ],
+    },
+    {
+      heading: "Goals that matter in real life",
+      paragraphs: [
+        "Affirming ABA is practical. Goals are built around your family\u2019s real life: getting dressed for school, tolerating a haircut, asking for help, playing alongside a sibling, crossing a parking lot safely, telling a teacher they need the bathroom.",
+        "My background is in generalization — making sure a skill learned in one place actually works everywhere else. A skill your child can only do at a therapy table, with one person, using one set of materials, is not finished. Because we provide ABA in your home, we teach skills where they will be used: at your kitchen table, in your bathroom, in your backyard, with the people your child sees every day. Parents and caregivers are partners in that process, not bystanders.",
+      ],
+    },
+    {
+      heading: "What the first visit looks like",
+      paragraphs: [
+        "Our first visit is focused on getting to know your child — not on testing them. We watch how they play, what they love, how they communicate, and what a good day looks like in your home. We listen to you: your priorities, your concerns, your culture, your routines. A treatment plan built without that foundation is just paperwork.",
+        "From there, we build goals together and explain the why behind every one of them. You should always be able to ask, \u201CWhy are we working on this?\u201D and get a clear answer tied to your child\u2019s quality of life. If a goal only exists to make your child look less autistic, it does not belong in the plan.",
+      ],
+    },
+  ];
+  const providerQuestions = [
+    "How do you handle stimming?",
+    "Will my child be allowed to use AAC, signs, or pictures to communicate?",
+    "Who chooses the goals, and can I say no to a goal?",
+    "What happens if my child is upset or refuses?",
+    "How are parents involved in sessions and training?",
+    "How will you make sure skills carry over to school and community settings?",
+  ];
+  return (
+    <main data-testid="neurodiversity-guide-page-main">
+      <PageHero
+        eyebrow="Parent Guide"
+        title="What Is Neurodiversity-Affirming ABA? A Parent\u2019s Guide"
+        text="This guide explains what neurodiversity-affirming ABA is, how it differs from older approaches, and what it looks like in your home."
+        image={assets.parent}
+        testId="neurodiversity-guide-hero"
+      />
+      <section className="bg-white py-16 md:py-24" data-testid="neurodiversity-guide-intro-section">
+        <div className="mx-auto max-w-4xl px-4 md:px-8">
+          <SectionLabel testId="neurodiversity-guide-byline-eyebrow">By Rosalyn Holmes, M.Ed., BCBA — Owner &amp; Clinical Director, Au-Some Teacher ABA Services</SectionLabel>
+          <p className="text-base leading-relaxed text-navy/75 md:text-lg" data-testid="neurodiversity-guide-intro-1">
+            If you are a parent researching ABA therapy for your child, you have probably seen two very different stories online. Some families describe ABA as life-changing. Others — including autistic adults who experienced it as children — describe it as harmful. As a BCBA who was a teacher first, with 20 years of experience working with children with disabilities, I take both of those stories seriously. They are why I practice the way I do.
+          </p>
+          <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg" data-testid="neurodiversity-guide-intro-2">
+            This guide explains what neurodiversity-affirming ABA is, how it differs from older approaches, and what it looks like in your home.
+          </p>
+        </div>
+      </section>
+      {sections.map((section, index) => (
+        <section key={section.heading} className={index % 2 === 0 ? "bg-slate py-16 md:py-20" : "bg-white py-16 md:py-20"} data-testid={`neurodiversity-guide-section-${index + 1}`}>
+          <div className="mx-auto max-w-4xl px-4 md:px-8">
+            <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl" data-testid={`neurodiversity-guide-section-${index + 1}-title`}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph, pIndex) => (
+              <p key={pIndex} className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </section>
+      ))}
+      <section className="bg-slate py-16 md:py-20" data-testid="neurodiversity-guide-questions-section">
+        <div className="mx-auto max-w-4xl px-4 md:px-8">
+          <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl" data-testid="neurodiversity-guide-questions-title">Questions to ask any ABA provider</h2>
+          <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
+            Whether you choose us or another provider, these questions can help you find affirming care:
+          </p>
+          <ul className="mt-6 grid gap-3">
+            {providerQuestions.map((question) => (
+              <li key={question} className="rounded-xl bg-white px-4 py-3 text-navy shadow-sm">
+                {question}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
+            A provider who welcomes these questions is a good sign.
+          </p>
+        </div>
+      </section>
+      <section className="bg-white py-16 md:py-20" data-testid="neurodiversity-guide-honesty-section">
+        <div className="mx-auto max-w-4xl px-4 md:px-8">
+          <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl" data-testid="neurodiversity-guide-honesty-title">A note on honesty</h2>
+          <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
+            No therapy can promise a specific outcome for a specific child, and you should be cautious of anyone who does. What we can promise is how we work: communication first, respect for your child\u2019s neurology and your family\u2019s values, goals that matter in daily life, and honest communication with you about progress.
+          </p>
+        </div>
+      </section>
+      <section className="bg-slate py-16 md:py-20" data-testid="neurodiversity-guide-about-section">
+        <div className="mx-auto max-w-4xl px-4 md:px-8">
+          <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl" data-testid="neurodiversity-guide-about-title">About Au-Some Teacher ABA Services</h2>
+          <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
+            Au-Some Teacher ABA Services provides in-home ABA therapy for children and teens ages 2 through 18 in Spring and the greater North Houston area, including Klein, The Woodlands, Conroe, Humble, Tomball, and Magnolia. I am Rosalyn Holmes, a Board Certified Behavior Analyst and former teacher, and I would be honored to get to know your child.
+          </p>
+          <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
+            If you are wondering whether neurodiversity-affirming ABA is right for your family, reach out through <a href="https://au-someteacher.com" className="font-bold text-teal underline">au-someteacher.com</a> or call us at 346-461-8230. The first conversation is just that — a conversation. No pressure, and no judgment about the path that brought you here.
+          </p>
+          <div className="mt-8">
+            <Button asChild className="rounded-full bg-teal px-8 py-6 font-bold text-white hover:bg-teal-dark" data-testid="neurodiversity-guide-cta-button">
+              <Link to="/become-a-client">Become a Client</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+      <FinalCTA />
+    </main>
+  );
+}
+
 function AppShell() {
   return (
     <>
@@ -3319,6 +3445,7 @@ function AppShell() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/rosalyn-holmes" element={<RosalynPage />} />
         <Route path="/careers" element={<Careers />} />
+        <Route path="/parent-guides/neurodiversity-affirming-aba" element={<NeurodiversityGuidePage />} />
         <Route path="/become-a-client" element={<BecomeClientPage />} />
       </Routes>
       <Footer />
