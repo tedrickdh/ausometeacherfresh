@@ -3348,7 +3348,7 @@ function NeurodiversityGuidePage() {
     <main data-testid="neurodiversity-guide-page-main">
       <PageHero
         eyebrow="Parent Guide"
-        title="What Is Neurodiversity-Affirming ABA? A Parent\u2019s Guide"
+        title="What Is Neurodiversity-Affirming ABA? A Parent’s Guide"
         text="This guide explains what neurodiversity-affirming ABA is, how it differs from older approaches, and what it looks like in your home."
         image={assets.parent}
         testId="neurodiversity-guide-hero"
@@ -3398,7 +3398,7 @@ function NeurodiversityGuidePage() {
         <div className="mx-auto max-w-4xl px-4 md:px-8">
           <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl" data-testid="neurodiversity-guide-honesty-title">A note on honesty</h2>
           <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
-            No therapy can promise a specific outcome for a specific child, and you should be cautious of anyone who does. What we can promise is how we work: communication first, respect for your child\u2019s neurology and your family\u2019s values, goals that matter in daily life, and honest communication with you about progress.
+            No therapy can promise a specific outcome for a specific child, and you should be cautious of anyone who does. What we can promise is how we work: communication first, respect for your child’s neurology and your family’s values, goals that matter in daily life, and honest communication with you about progress.
           </p>
         </div>
       </section>
