@@ -641,7 +641,7 @@ function CommercialSection() {
           <div className="relative aspect-video w-full overflow-hidden rounded-[1.5rem]">
             <iframe
               className="absolute inset-0 h-full w-full"
-              src="https://www.youtube.com/embed/LG7O6Ph513A"
+              src="https://www.youtube.com/embed/ba4bMNX0_Po"
               title="Au-Some Teacher ABA Services commercial — a mother and her son practicing asking for help together at their kitchen table"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
