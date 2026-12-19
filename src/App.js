@@ -626,6 +626,40 @@ function Hero() {
   );
 }
 
+function CommercialSection() {
+  return (
+    <section className="bg-white py-20 md:py-28" data-testid="commercial-section">
+      <div className="mx-auto max-w-5xl px-4 md:px-8">
+        <div className="text-center">
+          <SectionLabel testId="commercial-eyebrow">Watch</SectionLabel>
+          <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-5xl" data-testid="commercial-title">Can we do it together?</h2>
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-navy/75 md:text-lg" data-testid="commercial-copy">
+            See what in-home ABA therapy looks like in a family&apos;s everyday moments — asking for help, taking turns, and practicing together at home.
+          </p>
+        </div>
+        <div className="mt-10 overflow-hidden rounded-[2rem] bg-slate p-2 shadow-2xl shadow-navy/15" data-testid="commercial-player-wrap">
+          <div className="relative aspect-video w-full overflow-hidden rounded-[1.5rem]">
+            <iframe
+              className="absolute inset-0 h-full w-full"
+              src="https://www.youtube.com/embed/LG7O6Ph513A"
+              title="Au-Some Teacher ABA Services commercial — a mother and her son practicing asking for help together at their kitchen table"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              data-testid="commercial-youtube-embed"
+            />
+          </div>
+        </div>
+        <div className="mt-8 text-center">
+          <Button asChild className="rounded-full bg-teal px-8 py-6 text-base font-bold text-white shadow-xl shadow-teal/20 transition-transform duration-200 hover:-translate-y-0.5 hover:bg-teal-dark" data-testid="commercial-cta-button">
+            <Link to="/become-a-client">Start with a conversation <Icons.ArrowRight className="h-5 w-5" /></Link>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function InsurancePreview() {
   const plans = ["Texas Children's Health Plan", "Blue Cross Blue Shield of Texas", "Aetna"];
   return (
@@ -1173,6 +1207,7 @@ function HomePage() {
 
       <main data-testid="homepage-main">
         <Hero />
+        <CommercialSection />
         <InsurancePreview />
         <ParentConnection />
         <ServicesSection />
