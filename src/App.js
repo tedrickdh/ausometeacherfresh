@@ -89,6 +89,9 @@ const serviceAreas = [
   "Humble",
   "Tomball",
   "Magnolia",
+  "New Caney",
+  "Porter",
+  "Splendora",
 ];
 
 const navItems = [
@@ -3447,7 +3450,7 @@ function NeurodiversityGuidePage() {
         <div className="mx-auto max-w-4xl px-4 md:px-8">
           <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl" data-testid="neurodiversity-guide-about-title">About Au-Some Teacher ABA Services</h2>
           <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
-            Au-Some Teacher ABA Services provides in-home ABA therapy for children and teens ages 2 through 18 in Spring and the greater North Houston area, including Klein, The Woodlands, Conroe, Humble, Tomball, and Magnolia. I am Rosalyn Holmes, a Board Certified Behavior Analyst and former teacher, and I would be honored to get to know your child.
+            Au-Some Teacher ABA Services provides in-home ABA therapy for children and teens ages 2 through 18 in Spring and the greater North Houston area, including Klein, The Woodlands, Conroe, Humble, Tomball, Magnolia, New Caney, Porter, and Splendora. I am Rosalyn Holmes, a Board Certified Behavior Analyst and former teacher, and I would be honored to get to know your child.
           </p>
           <p className="mt-5 text-base leading-relaxed text-navy/75 md:text-lg">
             If you are wondering whether neurodiversity-affirming ABA is right for your family, reach out through <a href="https://au-someteacher.com" className="font-bold text-teal underline">au-someteacher.com</a> or call us at 346-461-8230. The first conversation is just that — a conversation. No pressure, and no judgment about the path that brought you here.
