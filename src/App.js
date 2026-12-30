@@ -266,6 +266,10 @@ const faqs = [
     a: "Yes. We currently list Texas Children's Health Plan among accepted plans and can help families verify benefits before beginning services.",
   },
   {
+    q: "Do you accept TRICARE?",
+    a: "Yes — as a non-network participating provider. ABA under TRICARE runs through the Autism Care Demonstration (ACD), and a referral from your child's diagnosing provider is required before services can be authorized. Start with a free benefits check and we will verify your coverage first.",
+  },
+  {
     q: "Are you accepting new clients?",
     a: "Yes. Au-Some Teacher ABA Services is currently accepting new clients throughout the Greater Houston area.",
   },
@@ -1259,7 +1263,9 @@ function InsurancePage() {
           <div>
             <SectionLabel testId="insurance-detail-eyebrow">Accepted plans</SectionLabel>
             <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-5xl" data-testid="insurance-detail-title">Start with a benefit check.</h2>
-            <p className="mt-5 text-base leading-relaxed text-navy/75" data-testid="insurance-detail-copy">We currently list Texas Children&apos;s Health Plan, Blue Cross Blue Shield of Texas, and Aetna. Plan coverage varies, so verification is the best first step.</p>
+            <p className="mt-5 text-base leading-relaxed text-navy/75" data-testid="insurance-detail-copy">We currently list Texas Children&apos;s Health Plan, Blue Cross Blue Shield of Texas, and Aetna, and we work with TRICARE families as a non-network participating provider. Plan coverage varies, so verification is the best first step.</p>
+            <h3 className="mt-8 font-display text-2xl font-semibold tracking-tight text-navy" data-testid="insurance-tricare-title">TRICARE families welcome</h3>
+            <p className="mt-4 text-base leading-relaxed text-navy/75" data-testid="insurance-tricare-copy">Au-Some Teacher ABA Services is in-network with Blue Cross and Blue Shield of Texas, and we also work with TRICARE families as a non-network participating provider. ABA under TRICARE is covered through the Autism Care Demonstration (ACD). A referral from your child&apos;s TRICARE-authorized diagnosing provider, submitted to TriWest, is required before assessment and treatment can be authorized. We will walk you through each step. Your cost is set by TRICARE, not by us, based on your plan. Start with a free benefits check below and choose TRICARE, and we will verify your coverage before anything is billed.</p>
           </div>
           <LeadForm kind="insurance" title="Verify your benefits" compact />
         </div>
